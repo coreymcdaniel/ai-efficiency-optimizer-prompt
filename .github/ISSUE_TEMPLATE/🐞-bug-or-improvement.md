@@ -3,7 +3,7 @@ name: "\U0001F41E Bug or improvement"
 about: Something is unclear, wrong, outdated, or could work better
 title: "[Problem or Improvement] "
 labels: enhancement
-assignees: coreymcd37
+assignees: coreymcdaniel
 type: Bug
 
 ---

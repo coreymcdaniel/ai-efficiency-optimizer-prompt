@@ -40,7 +40,7 @@ All notable changes to this project are documented here. The format is based on 
 
 ### Changed
 
-- Renamed the project to **Ai Efficiency Optimizer Prompt**. The repository is now `coreymcd37/ai-efficiency-optimizer-prompt`; old links redirect automatically.
+- Renamed the project to **Ai Efficiency Optimizer Prompt**. The repository is now `coreymcdaniel/ai-efficiency-optimizer-prompt`; old links redirect automatically.
 - The skill name in `SKILL.md` is now `ai-efficiency-optimizer-prompt`, so install it into a folder with that name.
 - `prompts/ai-efficiency-optimizer.txt` is now `prompts/ai-efficiency-optimizer-prompt.txt`.
 - Updated the title and links across the README, guide, templates, references, and social preview image. The guide's wording is unchanged.
@@ -49,7 +49,7 @@ All notable changes to this project are documented here. The format is based on 
 
 ### Changed
 
-- Renamed the project from Smart Efficiency Optimizer to **Ai Efficiency Optimizer**. The repository is now `coreymcd37/ai-efficiency-optimizer`; old links redirect automatically.
+- Renamed the project from Smart Efficiency Optimizer to **Ai Efficiency Optimizer**. The repository is now `coreymcdaniel/ai-efficiency-optimizer`; old links redirect automatically.
 - Restructured the repository into the standard agent-skill layout, so the folder can be dropped straight into a skills directory.
 - `SMART-EFFICIENCY-OPTIMIZER.md` is now `SKILL.md`, with YAML frontmatter (`name`, `description`, `version`, `author`, `license`). The guide's wording is unchanged.
 - `prompts/smart-efficiency-optimizer.txt` is now `prompts/ai-efficiency-optimizer.txt` and stays in sync with `SKILL.md`.
@@ -77,8 +77,8 @@ All notable changes to this project are documented here. The format is based on 
 - Setup instructions for ChatGPT, Claude, Gemini, GitHub Copilot, and APIs.
 - Contributing guide, code of conduct, security policy, support guide, and issue and pull request templates.
 
-[1.2.1]: https://github.com/coreymcd37/ai-efficiency-optimizer-prompt/compare/v1.2.0...v1.2.1
-[1.2.0]: https://github.com/coreymcd37/ai-efficiency-optimizer-prompt/compare/v1.1.1...v1.2.0
-[1.1.1]: https://github.com/coreymcd37/ai-efficiency-optimizer-prompt/compare/v1.1.0...v1.1.1
-[1.1.0]: https://github.com/coreymcd37/ai-efficiency-optimizer-prompt/compare/v1.0.0...v1.1.0
-[1.0.0]: https://github.com/coreymcd37/ai-efficiency-optimizer-prompt/releases/tag/v1.0.0
+[1.2.1]: https://github.com/coreymcdaniel/ai-efficiency-optimizer-prompt/compare/v1.2.0...v1.2.1
+[1.2.0]: https://github.com/coreymcdaniel/ai-efficiency-optimizer-prompt/compare/v1.1.1...v1.2.0
+[1.1.1]: https://github.com/coreymcdaniel/ai-efficiency-optimizer-prompt/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/coreymcdaniel/ai-efficiency-optimizer-prompt/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/coreymcdaniel/ai-efficiency-optimizer-prompt/releases/tag/v1.0.0

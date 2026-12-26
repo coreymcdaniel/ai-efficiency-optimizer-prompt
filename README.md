@@ -6,9 +6,9 @@
 
 **Save money and usage credit when using AI models.**
 
-[![License: MIT](https://img.shields.io/github/license/coreymcd37/ai-efficiency-optimizer-prompt)](LICENSE)
+[![License: MIT](https://img.shields.io/github/license/coreymcdaniel/ai-efficiency-optimizer-prompt)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last commit](https://img.shields.io/github/last-commit/coreymcd37/ai-efficiency-optimizer-prompt)](https://github.com/coreymcd37/ai-efficiency-optimizer-prompt/commits/main)
+[![Last commit](https://img.shields.io/github/last-commit/coreymcdaniel/ai-efficiency-optimizer-prompt)](https://github.com/coreymcdaniel/ai-efficiency-optimizer-prompt/commits/main)
 
 ## Contents
 
@@ -80,7 +80,7 @@ The repo folder is the skill. Clone it into your tool's skills directory so the 
 **Claude Code** (personal skills):
 
 ```bash
-git clone https://github.com/coreymcd37/ai-efficiency-optimizer-prompt.git ~/.claude/skills/ai-efficiency-optimizer-prompt
+git clone https://github.com/coreymcdaniel/ai-efficiency-optimizer-prompt.git ~/.claude/skills/ai-efficiency-optimizer-prompt
 ```
 
 For a single project, clone it into `.claude/skills/ai-efficiency-optimizer-prompt` inside that project instead.
@@ -201,7 +201,7 @@ Yes. It's MIT licensed. Fork it, trim it, and adapt it.
 - [ ] More worked examples
 - [ ] Translations
 
-Have an idea? [Open an issue](https://github.com/coreymcd37/ai-efficiency-optimizer-prompt/issues/new/choose) or start a [discussion](https://github.com/coreymcd37/ai-efficiency-optimizer-prompt/discussions).
+Have an idea? [Open an issue](https://github.com/coreymcdaniel/ai-efficiency-optimizer-prompt/issues/new/choose) or start a [discussion](https://github.com/coreymcdaniel/ai-efficiency-optimizer-prompt/discussions).
 
 ## How this was made
 
@@ -211,7 +211,7 @@ I developed and tested this guide through my own AI-assisted workflow. I wrote t
 
 ## Contributing
 
-This is meant to grow. If you have a better rung for the ladder, a token-saving trick, a tool-specific setup guide, or a fix, I'd love your help. Open an issue, start a discussion, or send a pull request. Everyone's welcome to build on it, collaborate, and contribute. See [CONTRIBUTING.md](CONTRIBUTING.md) to get started, and look for issues labelled [`good first issue`](https://github.com/coreymcd37/ai-efficiency-optimizer-prompt/labels/good%20first%20issue).
+This is meant to grow. If you have a better rung for the ladder, a token-saving trick, a tool-specific setup guide, or a fix, I'd love your help. Open an issue, start a discussion, or send a pull request. Everyone's welcome to build on it, collaborate, and contribute. See [CONTRIBUTING.md](CONTRIBUTING.md) to get started, and look for issues labelled [`good first issue`](https://github.com/coreymcdaniel/ai-efficiency-optimizer-prompt/labels/good%20first%20issue).
 
 ## License
 
